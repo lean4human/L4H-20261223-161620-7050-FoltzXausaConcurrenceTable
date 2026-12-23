@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-161620-7050-FoltzXausaConcurrenceTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2817554f312d990419ac0f139c534c549c48af4a831ea1456f606de001d6fc4d",
+      "source": {
+        "revision": "8853838cc22c26c1d40063919d16fa35150753b5",
+        "path": "README.md",
+        "sha256": "3f4fd337d183c95efb3a39ee471431065335a0517f4cc4c434fa7ebb22463f13",
+        "authors": [
+          "Scott M. Foltz",
+          "Paolo Xausa"
+        ],
+        "locator": "OEIS A401168, revision fourteen, lines two through five, eight, ten and twelve, printed terms, linked table, reported finite check and example, with offset on line twenty five",
+        "prior_credit": "Scott M. Foltz supplied the initial terms and example and reported the finite check through one hundred million. Paolo Xausa supplied the table of ten thousand values. Malcolm McBratney’s later unreviewed note reports a larger finite range."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge1$, set $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ For each integer $k\\ge0$, put $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ Let $a(n)$ be the least $k$ with $C_n(k)<1/2$.\n\nFor each index from one through ten thousand, the minimum equals the corresponding entry of Paolo Xausa’s table linked from A401168. All ten thousand values are encoded in the target.\n\nThe first 48 values, in order, are\n\n$(6,17,33,54,80,112,149,191,238,291,349,412)$\n\n$(481,554,633,718,807,902,1002,1107,1218,1334,1455,1582)$\n\n$(1713,1850,1992,2140,2293,2451,2614,2783,2956,3136,3320,3510)$\n\n$(3704,3905,4110,4321,4537,4758,4985,5216,5453,5696,5943,6196)$\n\nFor $n=1$ we have $x=4/5$, $0.5918\\le C_1(5)<0.5919$ and $0.4905\\le C_1(6)<0.4906$, with $a(1)=6$.\n\nFor every integer $1\\le n\\le 10^8$ the following identity holds. $$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$",
+          "title": "The first ten thousand concurrence thresholds and Foltz’s finite check",
+          "value": "The target distinguishes the recorded values and the larger finite claim. It requires the first crossing at every stated index."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge1$，令 $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ 对每个整数 $k\\ge0$，记 $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ 令 $a(n)$ 为满足 $C_n(k)<1/2$ 的最小非负整数 $k$。\n\n从第一项到第一万项，最小值均等于 A401168 所附 Paolo Xausa 数表中的对应值。命题声明包含全部一万项。\n\n前 48 项按顺序排列如下。\n\n$(6,17,33,54,80,112,149,191,238,291,349,412)$\n\n$(481,554,633,718,807,902,1002,1107,1218,1334,1455,1582)$\n\n$(1713,1850,1992,2140,2293,2451,2614,2783,2956,3136,3320,3510)$\n\n$(3704,3905,4110,4321,4537,4758,4985,5216,5453,5696,5943,6196)$\n\n当 $n=1$ 时，$x=4/5$，$0.5918\\le C_1(5)<0.5919$，$0.4905\\le C_1(6)<0.4906$，且 $a(1)=6$。\n\n对于每个整数 $1\\le n\\le 10^8$，有 $$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$",
+          "title": "前一万个共生度阈值与 Foltz 的有限范围验证",
+          "value": "目标同时包含附表的数值和范围更大的有限结论，每项都要求给出首次越过阈值的次数。"
+        }
+      }
+    }
+  }
 }
